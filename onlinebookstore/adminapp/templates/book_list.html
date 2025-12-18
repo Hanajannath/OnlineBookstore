@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>booklist</title>
+</head>
+<body>
+    <div style="display:flex; flex-wrap:wrap; gap:20px;">
+    {% for book in books %}
+        <div style="border:1px solid #ccc; padding:10px; width:200px; border-radius:10px;">
+            
+            <h3>{{ book.title }}</h3>
+            <p><b>Author:</b> {{ book.author }}</p>
+            <p><b>Category:</b> {{ book.category }}</p>
+            <p><b>Price:</b> {{ book.price }}</p>
+            <p>{{ book.description }}</p>
+            <a href="{% url 'edit_book' book.id %}" class="btn btn-warning">Edit</a>
+            <a href="{% url 'delete_book' book.id %}">DELETE</a>
+        </div>
+    {% empty %}
+        <p>No books found.</p>
+    {% endfor %}
+</div>
+</body>
+</html>
