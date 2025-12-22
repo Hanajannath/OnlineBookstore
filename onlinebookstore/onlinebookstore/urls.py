@@ -20,8 +20,8 @@ from django.conf import settings
 from django.conf.urls.static import static
 
 urlpatterns = [
-    path('adminpanel/', admin.site.urls),
-    path('',include("adminapp.urls")),
+    path('admin/', admin.site.urls),
+    path('adminpanel/',include("adminapp.urls")),
     path('',include("user_app.urls")),
 ]
 if settings.DEBUG:
