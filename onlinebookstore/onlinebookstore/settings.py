@@ -79,10 +79,10 @@ WSGI_APPLICATION = 'onlinebookstore.wsgi.application'
 DATABASES = { 
     'default': { 
         'ENGINE': 'django.db.backends.mysql', 
-        'NAME': 'bookstore',          # Your MySQL database name 
-        'USER': 'root',             # Your MySQL username 
+        'NAME': 'hanajannath$bookstore',          # Your MySQL database name 
+        'USER': 'hanajannath',             # Your MySQL username 
         'PASSWORD': 'root',  # Your MySQL password 
-        'HOST': 'localhost',        # Usually localhost 
+        'HOST': 'hanajannath.mysql.pythonanywhere-services.com',        # Usually localhost 
         'PORT': '3306',             # Default MySQL port 
         'OPTIONS': { 
             'init_command': "SET sql_mode='STRICT_TRANS_TABLES'", 
