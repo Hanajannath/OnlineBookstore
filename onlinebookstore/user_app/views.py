@@ -72,13 +72,13 @@ def session_login(request):
                 return HttpResponse("Invalid Password")
        except User.DoesNotExist: 
             return HttpResponse("User does not exist")
-   return render(request, 'login.html')
+   return render(request, 'user_app/login.html')
 
 def session_dashboard(request):
     username_session = request.session.get('username') 
     username_cookie=request.COOKIES.get('username')
     if 'username' in request.session:
-        return render(request, 'dashboard.html',{'username': username_session,'cookie_user':username_cookie}) 
+        return render(request, 'user_app/dashboard.html',{'username': username_session,'cookie_user':username_cookie}) 
     else: 
         return redirect('session_login')
 def session_logout(request):

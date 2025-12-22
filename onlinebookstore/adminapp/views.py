@@ -23,21 +23,21 @@ def add_book(request):
                 description=description,
                 image=image
              )
-    return render(request,'addbook.html',{'form':form})
+    return render(request,'adminapp/addbook.html',{'form':form})
 
 def add_category(request):
     if request.method=="POST":
         form=CategoryForm(request.POST)
         if form.is_valid():
             form.save()
-        return render(request,'add_category.html',{'form':form})
+        return render(request,'adminapp/add_category.html',{'form':form})
     else:
         form=CategoryForm
-    return render(request,'add_category.html',{'form':form})
+    return render(request,'adminapp/add_category.html',{'form':form})
 
 def book_list(request): 
     books = Book.objects.all()
-    return render(request,'book_list.html',{'books':books})
+    return render(request,'adminapp/book_list.html',{'books':books})
 def edit_book(request, id): 
     book = Book.objects.get(id=id)
     if request.method == 'POST': 
@@ -59,8 +59,8 @@ def edit_book(request, id):
             'description': book.description
         })
 
-    return render(request, 'edit_book.html', {'form': form}) 
+    return render(request, 'adminapp/edit_book.html', {'form': form}) 
 def delete_book(request, id):
     book = Book.objects.get(id=id)
     book.delete()
-    return redirect('book_list')
+    return redirect('adminapp/book_list.html')
