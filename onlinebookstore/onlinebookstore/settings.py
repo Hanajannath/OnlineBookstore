@@ -81,7 +81,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql', 
         'NAME': 'hanajannath$bookstore',          # Your MySQL database name 
         'USER': 'hanajannath',             # Your MySQL username 
-        'PASSWORD': 'root',  # Your MySQL password 
+        'PASSWORD': 'anywhere@8086',  # Your MySQL password 
         'HOST': 'hanajannath.mysql.pythonanywhere-services.com',        # Usually localhost 
         'PORT': '3306',             # Default MySQL port 
         'OPTIONS': { 
