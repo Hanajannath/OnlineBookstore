@@ -44,11 +44,11 @@ from django.http import HttpResponse
 def userindex(request):
     books=Book.objects.all()
     cat=Category.objects.all()
-    return render(request,'userindex.html',{'books':books,'cat':cat})
+    return render(request,'user_app/userindex.html',{'books':books,'cat':cat})
 def category(request,id):
     category=Category.objects.get(id=id)
     books=Book.objects.filter(category=category)
-    return render(request,'userindex.html',{'category': category,
+    return render(request,'user_app/userindex.html',{'category': category,
         'books': books,
         'cat': Category.objects.all()   
     })
