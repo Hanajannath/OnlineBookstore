@@ -20,7 +20,7 @@ from.import views
 
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+   
     path('add_book',views.add_book,name='add_book'),
     path('add_category',views.add_category,name="add_category"),
     path('book_list',views.book_list,name="book_list"),

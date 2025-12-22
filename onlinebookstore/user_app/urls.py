@@ -21,7 +21,7 @@ from.import views
 
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+   
     # path('Register_user',views.Register_user,name="Register_user"),
     # path('login_user',views.login_user,name="login_user"),
     # path('dashboard1',views.dashboard1,name="dashboard1"),
